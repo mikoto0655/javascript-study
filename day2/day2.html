@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Day2 JSアプリ</title>
+</head>
+<body>
+
+    <p>数字を入力してください：</p>
+  <input type="text" id="numInput">
+  <button onclick="checkEvenOdd()">判定する</button>
+
+  <h2 id="result"></h2>
+
+  <h1>九九の表示</h1>
+  <p id="result2"></p>
+
+  <script>
+    let output = "";
+    for (let i = 1; i <= 9; i++) {
+      for (let j = 1; j <= 9; j++) {
+        output += i + " × " + j + " = " + (i * j) + "<br>";
+      }
+      output += "<hr>";
+    }
+    document.getElementById("result2").innerHTML = output;
+  </script>
+
+  <h1>じゃんけんゲーム</h1>
+  <p>好きな手を選んでください：</p>
+  <button onclick="play('グー')">グー</button>
+  <button onclick="play('チョキ')">チョキ</button>
+  <button onclick="play('パー')">パー</button>
+
+  <h2 id="result3"></h2>
+
+  <script src="day2.js"></script>
+</body>
+</html>
